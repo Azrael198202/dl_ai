@@ -16,13 +16,13 @@ data/
 **/*.tar.gz
 **/*.zip
 
-# pytorch/outputs
+# model outputs
 outputs/
 **/outputs/
 *.pt
 *.pth
 
-# python venv/cache
+# venv / cache
 .venv/
 __pycache__/
 *.pyc
