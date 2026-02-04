@@ -9,3 +9,20 @@ dl_ai_cifar10/outputs/last.pt
 dl_ai_cifar10/outputs/logs.jsonl
 dl_ai_cifar10/outputs_ft/best.pt
 dl_ai_cifar10/outputs_ft/last.pt
+
+# datasets / downloads
+data/
+**/data/
+**/*.tar.gz
+**/*.zip
+
+# pytorch/outputs
+outputs/
+**/outputs/
+*.pt
+*.pth
+
+# python venv/cache
+.venv/
+__pycache__/
+*.pyc
