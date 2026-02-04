@@ -1,0 +1,11 @@
+dl_ai_cifar10/data/cifar-10-batches-py/batches.meta
+dl_ai_cifar10/data/cifar-10-batches-py/data_batch_1
+dl_ai_cifar10/data/cifar-10-batches-py/data_batch_2
+dl_ai_cifar10/data/cifar-10-batches-py/data_batch_3
+dl_ai_cifar10/data/cifar-10-batches-py/data_batch_4
+dl_ai_cifar10/data/cifar-10-batches-py/data_batch_5
+dl_ai_cifar10/outputs/best.pt
+dl_ai_cifar10/outputs/last.pt
+dl_ai_cifar10/outputs/logs.jsonl
+dl_ai_cifar10/outputs_ft/best.pt
+dl_ai_cifar10/outputs_ft/last.pt

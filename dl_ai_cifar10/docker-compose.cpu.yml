@@ -1,0 +1,8 @@
+services:
+  ai:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DEVICE=cpu
+      - FORCE_CPU=1
